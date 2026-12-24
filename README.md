@@ -9,9 +9,9 @@ Página estática da central oficial de downloads da Titan Group.
 
 ## Publicação com GitHub Pages
 1. Abra **Settings → Pages** neste repositório.
-2. Em **Build and deployment**, escolha **Deploy from a branch**.
-3. Selecione a branch **main** e a pasta **/(root)**.
-4. Salve e aguarde o GitHub publicar o endereço do site.
+2. Em **Build and deployment**, selecione **GitHub Actions**.
+3. O workflow em `.github/workflows/deploy-pages.yml` publica automaticamente a cada atualização da branch `main`.
+4. Acompanhe o resultado na aba **Actions**.
 
 ## Integrar ao site oficial
 Adicione um item **Downloads** à navegação do site oficial da Titan Group apontando para o endereço publicado pelo GitHub Pages. Se futuramente o site principal usar domínio próprio, a central pode receber um subdomínio ou ser incorporada como rota.
